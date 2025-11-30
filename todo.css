@@ -1,0 +1,53 @@
+input{
+    background-color: black;
+    text-align: center;
+    margin: auto;
+    width: 1000px;
+    height: 35px;
+    color: aqua;
+    text-shadow: 1px 1px white;
+    font-size: large;
+    align-self: last baseline;
+}
+
+button{
+    background-color: black;
+    text-align: center;
+    color: aqua;
+    size: 100px;
+    width: 200px;
+}
+#add-btn:hover{
+    cursor: pointer;
+}
+
+ul{
+    margin-bottom: 10px;
+    list-style: none;   
+    font-size: 30px;
+    background-color: beige;
+}
+li{
+    text-align: center;
+    border: 5px solid black;
+    padding: 2px;
+    margin-bottom: 10px;
+    background-color: aquamarine;
+    align-items: center;
+}
+h1{
+    text-align: center;
+    color: blueviolet;
+    font-size: 60px;
+    border: solid 5px  black ;
+    padding: 10px 10px 10px 10px;
+    margin-bottom: 20px;
+}
+#navigation{
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    border: 10px double green;
+    margin-bottom: 10px;
+    height: 50px;
+}
